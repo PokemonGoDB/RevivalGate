@@ -14,7 +14,7 @@ I build this with Claude (Anthropic's AI) as my development assistant; every gam
 running the real game.
 
 The hosted service runs at `wg.swanrevival.com`. How to play, and the leaderboards, are at
-<https://swanrevival.com/revival-gate/>. The easiest way to play is the
+<https://retroretold.com/revival-gate/>. The easiest way to play is the
 [MesenCE fork](https://github.com/PokemonGoDB/MesenCE) (GPL-3.0), which has this adapter built in.
 
 ## What's here
